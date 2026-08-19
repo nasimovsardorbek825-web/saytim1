@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sardor Nasimov | Full-Stack Developer</title>
+    <link rel="stylesheet" href="sytle.css">
+
+    <style>
+    </style>
+</head>
+
+<body>
+    <div class="loader" id="loader">
+        <div class="loader-logo">SN</div>
+        <div class="loader-bar"><span></span></div><small style="margin-top:12px;color:#71809a">LOADING
+            PORTFOLIO...</small>
+    </div>
+    <div id="cursorGlow"></div>
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#home">Bosh sahifa</a><a href="#about">Men haqimda</a><a href="#skills">Ko‘nikmalar</a><a
+            href="#projects">Loyihalar</a><a href="#contact">Aloqa</a>
+        <a href="#services">Xizmatlar</a><a href="#stats">Statistika</a><a href="#experience">Tajriba</a><a
+            href="#achievements">Yutuqlar</a><a href="#testimonials">Fikrlar</a>
+    </div>
+
+
+    <!-- BACKGROUND -->
+    <canvas id="particles"></canvas>
+
+    <div class="glow"></div>
+
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+
+            <div class="logo-border"></div>
+
+            <div class="logo-text">
+                <span>S</span>
+                <span>N</span>
+            </div>
+
+            <div class="logo-shine"></div>
+
+        </div>
+
+
+        <nav>
+
+            <a href="#home">
+                Bosh sahifa
+            </a>
+
+            <a href="#about">
+                Men haqimda
+            </a>
+
+            <a href="#skills">
+                Ko‘nikmalar
+            </a>
+
+            <a href="#projects">
+                Loyihalar
+            </a>
+
+            <a href="#contact">
+                Aloqa
+            </a>
+
+            <a href="#services">Xizmatlar</a><a href="#stats">Statistika</a><a href="#experience">Tajriba</a><a
+                href="#achievements">Yutuqlar</a><a href="#testimonials">Fikrlar</a>
+        </nav>
+        <button class="lang-btn" id="langBtn">UZ</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+
+
+        <div class="header-tools">
+            <button class="tool-btn" id="themeBtn" title="Dark / Light mode">☾</button>
+            <button class="tool-btn" id="accentBtn" title="Accent color">◉</button>
+            <div class="clock-box" id="clockBox">00:00</div>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="small-title"><span class="typing" id="typingText">FULL-STACK DEVELOPER</span></div>
+            <div class="status"><span class="status-dot"></span> Available for work</div>
+
+            <h1>
+                Sardor
+                <span>Nasimov</span>
+            </h1>
+
+            <p>
+                Zamonaviy web saytlar, JavaScript
+                ilovalari, backend tizimlar, API
+                va database bilan ishlaydigan
+                Full-Stack Developer.
+            </p>
+
+
+            <div class="buttons">
+
+                <a href="#projects" class="btn btn-primary">
+                    Loyihalarim
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Bog‘lanish
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <div class="section-number">
+            01. ABOUT ME
+        </div>
+
+        <h2 class="section-title">
+            Men haqimda
+        </h2>
+
+
+        <div class="about-grid">
+
+            <div class="card">
+
+                <h3>
+                    👨‍💻 Full-Stack Developer
+                </h3>
+
+                <p>
+                    Men zamonaviy va foydalanuvchiga
+                    qulay web loyihalar yaratishga
+                    qiziqaman. Frontend va backend
+                    texnologiyalarini birgalikda
+                    ishlatib, to‘liq web tizimlar
+                    yarataman.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    ⚡ Texnologiyalar
+                </h3>
+
+                <p>
+                    HTML, CSS, JavaScript, Node.js,
+                    API, SQL va NoSQL database
+                    texnologiyalari bilan ishlayman.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <div class="section-number">
+            02. SKILLS
+        </div>
+
+        <h2 class="section-title">
+            Ko‘nikmalar
+        </h2>
+
+
+        <div class="card">
+            <div class="skill-item">
+                <div class="skill-head"><span>HTML5</span><span>95%</span></div>
+                <div class="skill-track">
+                    <div class="skill-fill" data-width="95%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-head"><span>CSS3</span><span>92%</span></div>
+                <div class="skill-track">
+                    <div class="skill-fill" data-width="92%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-head"><span>JavaScript</span><span>88%</span></div>
+                <div class="skill-track">
+                    <div class="skill-fill" data-width="88%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-head"><span>Node.js</span><span>82%</span></div>
+                <div class="skill-track">
+                    <div class="skill-fill" data-width="82%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-head"><span>REST API</span><span>86%</span></div>
+                <div class="skill-track">
+                    <div class="skill-fill" data-width="86%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-head"><span>SQL / NoSQL</span><span>80%</span></div>
+                <div class="skill-track">
+                    <div class="skill-fill" data-width="80%"></div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+        <div class="section-number">
+            03. PROJECTS
+        </div>
+
+        <h2 class="section-title">
+            Loyihalarim
+        </h2>
+
+
+        <div class="projects">
+
+            <div class="project">
+
+                <div class="project-number">
+                    01 / WEB
+                </div>
+
+                <h3>
+                    Web Application
+                </h3>
+
+                <p>
+                    JavaScript yordamida yaratilgan
+                    zamonaviy va interaktiv web
+                    application.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">
+                        HTML
+                    </span>
+
+                    <span class="tag">
+                        CSS
+                    </span>
+
+                    <span class="tag">
+                        JavaScript
+                    </span>
+
+                </div>
+                <span class="view-project">VIEW PROJECT →</span>
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-number">
+                    02 / BACKEND
+                </div>
+
+                <h3>
+                    Backend API
+                </h3>
+
+                <p>
+                    Server, API va database bilan
+                    ishlaydigan backend loyiha.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">
+                        Node.js
+                    </span>
+
+                    <span class="tag">
+                        API
+                    </span>
+
+                    <span class="tag">
+                        Database
+                    </span>
+
+                </div>
+                <span class="view-project">VIEW PROJECT →</span>
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-number">
+                    03 / JAVASCRIPT
+                </div>
+
+                <h3>
+                    JavaScript App
+                </h3>
+
+                <p>
+                    Interaktiv funksiyalar va
+                    dinamik interfeysga ega
+                    JavaScript loyihasi.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">
+                        JavaScript
+                    </span>
+
+                    <span class="tag">
+                        DOM
+                    </span>
+
+                    <span class="tag">
+                        API
+                    </span>
+
+                </div>
+                <span class="view-project">VIEW PROJECT →</span>
+            </div>
+
+        </div>
+
+
+        <!-- CODE BLOCK -->
+        <div class="code-box">
+
+            <pre>
+const developer = {
+    name: "Sardor Nasimov",
+    role: "Full-Stack Developer",
+
+    frontend: [
+        "HTML",
+        "CSS",
+        "JavaScript"
+    ],
+
+    backend: [
+        "Node.js",
+        "REST API"
+    ],
+
+    database: [
+        "SQL",
+        "NoSQL"
+    ]
+};
+
+console.log(
+    "Welcome to Sardor's Portfolio 🚀"
+);
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== EXTRA PORTFOLIO SECTIONS ===== -->
+    <section id="services">
+        <div class="section-number">05. SERVICES</div>
+        <h2 class="section-title">Xizmatlarim</h2>
+        <div class="projects">
+            <div class="project">
+                <div class="project-number">01 / WEB</div>
+                <h3>Web Development</h3>
+                <p>Zamonaviy, tezkor va responsive web saytlar.</p>
+                <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+                </div>
+            </div>
+            <div class="project">
+                <div class="project-number">02 / UI</div>
+                <h3>UI / UX Design</h3>
+                <p>Foydalanuvchiga qulay premium interfeyslar.</p>
+                <div class="tags"><span class="tag">UI</span><span class="tag">UX</span><span class="tag">Figma</span>
+                </div>
+            </div>
+            <div class="project">
+                <div class="project-number">03 / BACKEND</div>
+                <h3>Backend Development</h3>
+                <p>Server, database va API bilan ishlaydigan tizimlar.</p>
+                <div class="tags"><span class="tag">Node.js</span><span class="tag">API</span><span
+                        class="tag">SQL</span></div>
+            </div>
+            <div class="project">
+                <div class="project-number">04 / API</div>
+                <h3>API Integration</h3>
+                <p>Tayyor API xizmatlarini web loyihalarga ulash.</p>
+                <div class="tags"><span class="tag">REST</span><span class="tag">JSON</span><span class="tag">API</span>
+                </div>
+            </div>
+            <div class="project">
+                <div class="project-number">05 / MOBILE</div>
+                <h3>Responsive Design</h3>
+                <p>Telefon, planshet va kompyuterga mos dizayn.</p>
+                <div class="tags"><span class="tag">Mobile</span><span class="tag">Tablet</span><span
+                        class="tag">Desktop</span></div>
+            </div>
+            <div class="project">
+                <div class="project-number">06 / SPEED</div>
+                <h3>Optimization</h3>
+                <p>Sayt tezligi, UX va ishlash samaradorligini yaxshilash.</p>
+                <div class="tags"><span class="tag">Speed</span><span class="tag">SEO</span><span class="tag">UX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats">
+        <div class="section-number">06. STATISTICS</div>
+        <h2 class="section-title">Natijalar</h2>
+        <div class="projects stats-grid">
+            <div class="card stat-card"><strong class="counter" data-target="20">0</strong><span>Projects</span></div>
+            <div class="card stat-card"><strong class="counter" data-target="10">0</strong><span>Skills</span></div>
+            <div class="card stat-card"><strong class="counter" data-target="8">0</strong><span>Technologies</span>
+            </div>
+            <div class="card stat-card"><strong class="counter" data-target="100">0</strong><span>% Dedication</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="section-number">07. EXPERIENCE</div>
+        <h2 class="section-title">Rivojlanish yo‘lim</h2>
+        <div class="timeline">
+            <div class="timeline-item"><span>2024</span>
+                <div class="card">
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS va zamonaviy web interfeyslar.</p>
+                </div>
+            </div>
+            <div class="timeline-item"><span>2025</span>
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>Interaktiv web ilovalar, DOM va API.</p>
+                </div>
+            </div>
+            <div class="timeline-item"><span>2026</span>
+                <div class="card">
+                    <h3>Full-Stack Development</h3>
+                    <p>Frontend, backend, API va database texnologiyalari.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <div class="section-number">08. ACHIEVEMENTS</div>
+        <h2 class="section-title">Yutuqlar</h2>
+        <div class="about-grid">
+            <div class="card">
+                <h3>🚀 20+ Projects</h3>
+                <p>Turli web va dasturlash loyihalarida tajriba.</p>
+            </div>
+            <div class="card">
+                <h3>⚡ Modern Stack</h3>
+                <p>HTML, CSS, JavaScript, Node.js, API va database.</p>
+            </div>
+            <div class="card">
+                <h3>📱 Responsive</h3>
+                <p>Har xil ekranlarga mos interfeyslar.</p>
+            </div>
+            <div class="card">
+                <h3>💡 Creative</h3>
+                <p>Minimal, zamonaviy va qulay dizayn.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="section-number">09. TESTIMONIALS</div>
+        <h2 class="section-title">Fikrlar</h2>
+        <div class="about-grid">
+            <div class="card">
+                <h3>“Professional yondashuv”</h3>
+                <p>Sayt dizayni va funksiyalari zamonaviy ko‘rinishda.</p><small>— Client</small>
+            </div>
+            <div class="card">
+                <h3>“Tez va chiroyli”</h3>
+                <p>Responsive dizayn va animatsiyalar yaxshi ishlangan.</p><small>— Client</small>
+            </div>
+            <div class="card">
+                <h3>“Ajoyib natija”</h3>
+                <p>Loyiha talablariga mos va qulay yechim.</p><small>— Client</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <div class="section-number">
+            04. CONTACT
+        </div>
+
+        <h2 class="section-title">
+            Bog‘lanish
+        </h2>
+
+
+        <div class="contact-box">
+
+            <p>
+                Loyiha yoki hamkorlik bo‘yicha
+                men bilan quyidagi ijtimoiy
+                tarmoqlar orqali bog‘lanishingiz
+                mumkin.
+            </p>
+
+
+            <div class="socials">
+
+                <!-- TELEGRAM -->
+                <a class="social telegram" href="https://t.me/SARDORBEK_825" target="_blank" rel="noopener noreferrer">
+                    ✈️ Telegram
+                    <span>
+                        @SARDORBEK_825
+                    </span>
+                </a>
+
+
+                <!-- INSTAGRAM -->
+                <a class="social instagram" href="https://instagram.com/sardorbek_825" target="_blank"
+                    rel="noopener noreferrer">
+                    📸 Instagram
+                    <span>
+                        @sardorbek_825
+                    </span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <div class="modal" id="projectModal">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeProject()">×</button>
+            <div class="section-number" id="modalNumber">01 / WEB</div>
+            <h3 id="modalTitle">Web Application</h3>
+            <p id="modalText"></p>
+            <div class="tags" id="modalTags" style="margin-top:22px"></div>
+            <a href="#contact" class="btn btn-primary" style="display:inline-block;margin-top:25px"
+                onclick="closeProject()">Loyiha haqida bog‘lanish</a>
+        </div>
+    </div><button class="top-btn" id="topBtn" aria-label="Yuqoriga">↑</button>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            SN — Sardor Nasimov
+        </div>
+
+        <p>
+            Full-Stack Developer • Web • Backend • JavaScript
+        </p>
+
+
+        <div class="footer-social">
+
+            <a href="https://t.me/SARDORBEK_825" target="_blank" rel="noopener noreferrer">
+                ✈️ Telegram
+            </a>
+
+
+            <a href="https://instagram.com/sardorbek_825" target="_blank" rel="noopener noreferrer">
+                📸 Instagram
+            </a>
+
+        </div>
+
+
+        <div class="copyright">
+            © 2026 Sardor Nasimov.
+            Barcha huquqlar himoyalangan.
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        /* =========================
+           PARTICLE BACKGROUND
+        ========================= */
+
+        const canvas =
+            document.getElementById("particles");
+
+        const ctx =
+            canvas.getContext("2d");
+
+        let particles = [];
+
+
+        function resizeCanvas() {
+
+            canvas.width =
+                window.innerWidth;
+
+            canvas.height =
+                window.innerHeight;
+
+        }
+
+
+        resizeCanvas();
+
+
+        window.addEventListener(
+            "resize",
+            () => {
+
+                resizeCanvas();
+
+                createParticles();
+
+            }
+        );
+
+
+        class Particle {
+
+            constructor() {
+
+                this.x =
+                    Math.random()
+                    * canvas.width;
+
+                this.y =
+                    Math.random()
+                    * canvas.height;
+
+                this.size =
+                    Math.random() * 2 + 1;
+
+                this.speedX =
+                    (Math.random() - .5)
+                    * .5;
+
+                this.speedY =
+                    (Math.random() - .5)
+                    * .5;
+            }
+
+
+            update() {
+
+                this.x += this.speedX;
+
+                this.y += this.speedY;
+
+
+                if (
+                    this.x < 0 ||
+                    this.x > canvas.width
+                ) {
+                    this.speedX *= -1;
+                }
+
+
+                if (
+                    this.y < 0 ||
+                    this.y > canvas.height
+                ) {
+                    this.speedY *= -1;
+                }
+
+            }
+
+
+            draw() {
+
+                ctx.beginPath();
+
+                ctx.arc(
+                    this.x,
+                    this.y,
+                    this.size,
+                    0,
+                    Math.PI * 2
+                );
+
+                ctx.fillStyle =
+                    "#00c6ff";
+
+                ctx.fill();
+
+            }
+
+        }
+
+
+        function createParticles() {
+
+            particles = [];
+
+            const amount =
+                Math.min(
+                    100,
+                    Math.floor(
+                        window.innerWidth / 12
+                    )
+                );
+
+
+            for (
+                let i = 0;
+                i < amount;
+                i++
+            ) {
+
+                particles.push(
+                    new Particle()
+                );
+
+            }
+
+        }
+
+
+        createParticles();
+
+
+        function connectParticles() {
+
+            for (
+                let a = 0;
+                a < particles.length;
+                a++
+            ) {
+
+                for (
+                    let b = a + 1;
+                    b < particles.length;
+                    b++
+                ) {
+
+                    const dx =
+                        particles[a].x -
+                        particles[b].x;
+
+                    const dy =
+                        particles[a].y -
+                        particles[b].y;
+
+                    const distance =
+                        Math.sqrt(
+                            dx * dx +
+                            dy * dy
+                        );
+
+
+                    if (distance < 140) {
+
+                        ctx.beginPath();
+
+                        ctx.strokeStyle =
+                            `rgba(
+                                0,
+                                198,
+                                255,
+                                ${1 - distance / 140}
+                            )`;
+
+                        ctx.lineWidth = .5;
+
+                        ctx.moveTo(
+                            particles[a].x,
+                            particles[a].y
+                        );
+
+                        ctx.lineTo(
+                            particles[b].x,
+                            particles[b].y
+                        );
+
+                        ctx.stroke();
+
+                    }
+
+                }
+
+            }
+
+        }
+
+
+        function animate() {
+
+            ctx.clearRect(
+                0,
+                0,
+                canvas.width,
+                canvas.height
+            );
+
+
+            particles.forEach(
+                particle => {
+
+                    particle.update();
+
+                    particle.draw();
+
+                }
+            );
+
+
+            connectParticles();
+
+
+            requestAnimationFrame(
+                animate
+            );
+
+        }
+
+
+        animate();
+
+
+        /* =========================
+           SCROLL ANIMATION
+        ========================= */
+
+        const cards =
+            document.querySelectorAll(
+                ".card, .project"
+            );
+
+
+        const observer =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(
+                        entry => {
+
+                            if (
+                                entry.isIntersecting
+                            ) {
+
+                                entry.target.style.opacity =
+                                    "1";
+
+                                entry.target.style.transform =
+                                    "translateY(0)";
+
+                            }
+
+                        }
+                    );
+
+                },
+                {
+                    threshold: .15
+                }
+            );
+
+
+        cards.forEach(card => {
+
+            card.style.opacity = "0";
+
+            card.style.transform =
+                "translateY(30px)";
+
+            card.style.transition =
+                ".7s ease";
+
+            observer.observe(card);
+
+        });
+
+
+        /* =========================
+           NAVIGATION ACTIVE EFFECT
+        ========================= */
+
+        const navLinks =
+            document.querySelectorAll(
+                "nav a"
+            );
+
+
+        navLinks.forEach(link => {
+
+            link.addEventListener(
+                "click",
+                function () {
+
+                    navLinks.forEach(
+                        item => {
+                            item.style.color =
+                                "#ddd";
+                        }
+                    );
+
+
+                    this.style.color =
+                        "#00c6ff";
+
+                }
+            );
+
+        });
+
+
+
+        /* ===== PREMIUM INTERACTIONS ===== */
+        window.addEventListener("load", () => setTimeout(() => document.getElementById("loader")?.classList.add("hide"), 1700));
+        const cg = document.getElementById("cursorGlow"); document.addEventListener("mousemove", e => { if (cg) { cg.style.left = e.clientX + "px"; cg.style.top = e.clientY + "px" } });
+        const mb = document.getElementById("menuBtn"), mn = document.getElementById("mobileNav"); mb?.addEventListener("click", () => mn.classList.toggle("open")); mn?.querySelectorAll("a").forEach(a => a.addEventListener("click", () => mn.classList.remove("open")));
+        const words = ["FULL-STACK DEVELOPER", "WEB DEVELOPER", "JAVASCRIPT DEVELOPER", "CREATIVE CODER"]; let wi = 0, ci = 0, del = false;
+        function typeLoop() { const e = document.getElementById("typingText"); if (!e) return; const w = words[wi]; e.textContent = del ? w.slice(0, ci--) : w.slice(0, ci++); if (!del && ci > w.length) { del = true; return setTimeout(typeLoop, 1100) } if (del && ci < 0) { del = false; wi = (wi + 1) % words.length; ci = 0 } setTimeout(typeLoop, del ? 45 : 75) } typeLoop();
+        const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.style.width = e.target.dataset.width }), { threshold: .4 }); document.querySelectorAll(".skill-fill").forEach(x => so.observe(x));
+        document.querySelectorAll(".card,.project,.contact-box").forEach(x => x.classList.add("reveal")); const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add("visible") }), { threshold: .12 }); document.querySelectorAll(".reveal").forEach(x => ro.observe(x));
+        const pd = [{ n: "01 / WEB", t: "Web Application", d: "JavaScript yordamida yaratilgan zamonaviy, interaktiv va responsive web application.", tags: ["HTML", "CSS", "JavaScript"] }, { n: "02 / BACKEND", t: "Backend API", d: "Server, REST API va database bilan ishlaydigan backend loyiha arxitekturasi.", tags: ["Node.js", "REST API", "Database"] }, { n: "03 / JAVASCRIPT", t: "JavaScript App", d: "Interaktiv funksiyalar, DOM boshqaruvi va API integratsiyasiga ega JavaScript loyiha.", tags: ["JavaScript", "DOM", "API"] }];
+        function openProject(i) { const p = pd[i]; if (!p) return; document.getElementById("modalNumber").textContent = p.n; document.getElementById("modalTitle").textContent = p.t; document.getElementById("modalText").textContent = p.d; document.getElementById("modalTags").innerHTML = p.tags.map(x => `<span class="tag">${x}</span>`).join(""); document.getElementById("projectModal").classList.add("show") } function closeProject() { document.getElementById("projectModal").classList.remove("show") } document.getElementById("projectModal")?.addEventListener("click", e => { if (e.target.id === "projectModal") closeProject() });
+        document.querySelectorAll(".project").forEach((p, i) => p.addEventListener("click", () => openProject(i)));
+        const tb = document.getElementById("topBtn"); window.addEventListener("scroll", () => tb?.classList.toggle("show", scrollY > 500)); tb?.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
+        const lb = document.getElementById("langBtn"); let uz = true; lb?.addEventListener("click", () => { uz = !uz; lb.textContent = uz ? "UZ" : "EN"; document.documentElement.lang = uz ? "uz" : "en"; const m = uz ? ["Bosh sahifa", "Men haqimda", "Ko‘nikmalar", "Loyihalar", "Aloqa"] : ["Home", "About me", "Skills", "Projects", "Contact"];["home", "about", "skills", "projects", "contact"].forEach((id, i) => document.querySelectorAll(`a[href="#${id}"]`).forEach(a => a.textContent = m[i])) });
+
+
+        document.querySelectorAll(".counter").forEach(c => { const target = +c.dataset.target; const ob = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || c.dataset.done) return; c.dataset.done = 1; let n = 0; const run = () => { n = Math.min(target, n + Math.max(1, Math.ceil(target / 60))); c.textContent = n + (target === 100 ? "" : "+"); if (n < target) requestAnimationFrame(run) }; run() }), { threshold: .5 }); ob.observe(c) });
+
+
+        /* ===== HEADER TOOLS ===== */
+        const themeBtn = document.getElementById("themeBtn");
+        themeBtn?.addEventListener("click", () => {
+            document.body.classList.toggle("light-mode");
+            const light = document.body.classList.contains("light-mode");
+            themeBtn.textContent = light ? "☀" : "☾";
+            localStorage.setItem("portfolio-theme", light ? "light" : "dark");
+        });
+        if (localStorage.getItem("portfolio-theme") === "light") { document.body.classList.add("light-mode"); if (themeBtn) themeBtn.textContent = "☀" }
+
+        const accentBtn = document.getElementById("accentBtn");
+        const accents = ["accent-cyan", "accent-purple", "accent-green"]; let accentIndex = 0;
+        accentBtn?.addEventListener("click"), () =>
+            document.body.classList.remove(...accents);
+        accentIndex = (accentIndex + 1) % accents.length;
+        document.body.classList.add(accents[accentIndex]);
+        localStorage.setItem("portfolio-accent", accents[accentIndex]);
+
+        const savedAccent = localStorage.getItem("portfolio-accent");
+        if (savedAccent) { document.body.classList.add(savedAccent); accentIndex = Math.max(0, accents.indexOf(savedAccent)) }
+
+        function updateClock() { const d = new Date(); const h = String(d.getHours()).padStart(2, "0"), m = String(d.getMinutes()).padStart(2, "0"), s = String(d.getSeconds()).padStart(2, "0"); const c = document.getElementById("clockBox"); if (c) c.textContent = `${h}:${m}:${s}` }
+        updateClock(); setInterval(updateClock, 1000);
+
+
+    </script>
+
+</body>
+
+</html>
